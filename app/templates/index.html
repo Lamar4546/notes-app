@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block content %}
+  <h1>Your Notes</h1>
+  <ul>
+    {% for note in notes %}
+      <div class="note">
+        <h2>{{ note.title }}</h2>
+        <p>{{ note.content }}</p>
+        <form method="post" action="/delete/{{note.id}}" style="display: inline;">
+          <button type="submit"> Delete </button>
+        </form>
+      </div>
+        
+    {% endfor %}
+  </ul>
+{% endblock %}

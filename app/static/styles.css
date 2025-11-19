@@ -1,0 +1,26 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    align-items: center;
+}
+h1{
+    align-items: center;
+    font-family: 'Courier New', Courier, monospace;
+}
+nav{
+    background-color: #4CAF50; /* green */
+    padding: 10px 20px;
+    display: flex;
+    gap: 10px;
+    border-radius: 12px;
+}
+.Nav-button {
+    color: white;
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 8px;
+    background-color: #45a049; /* darker green */
+}
+.Nav-button:hover {
+    background-color: #3e8e41; /* even darker green */
+}
